@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=220&section=header&text=SHAKEEL%20AHMED%20SAMOO&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Android%20%7C%20Custom%20ROMs%20%7C%20Root%20Tools%20%7C%20Tech%20Explorer&descAlignY=60&descSize=15" width="100%" alt="Shakeel Ahmed profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=220&section=header&text=SHAKEEL%20AHMED&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Android%20%7C%20Custom%20ROMs%20%7C%20Root%20Tools%20%7C%20Tech%20Explorer&descAlignY=60&descSize=15" width="100%" alt="Shakeel Ahmed profile banner"/>
 
 <a href="https://lgv60.dev/"><img src="https://img.shields.io/badge/🌐%20Website-lgv60.dev-06B6D4?style=for-the-badge" alt="Website"/></a>
 <a href="https://github.com/shakeel277"><img src="https://img.shields.io/badge/GitHub-shakeel277-111827?style=for-the-badge&logo=github" alt="GitHub"/></a>
@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About Me
 
-Hey! I'm **Shakeel Ahmed Samoo** — a tech explorer passionate about Android, custom ROMs, root utilities, and device customization.
+Hey! I'm **Shakeel Ahmed** — a tech explorer passionate about Android, custom ROMs, root utilities, and device customization.
 
 - 📱 Focused on the **LG V60 ThinQ 5G** ecosystem
 - 🛠️ Exploring custom ROMs, ADB/Fastboot, KernelSU, Magisk, and LSPosed
