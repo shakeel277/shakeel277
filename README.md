@@ -61,8 +61,9 @@ ROM resources · Firmware · Recovery · ADB/Fastboot · Drivers · Guides · Ne
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shakeel277&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shakeel277&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=shakeel277&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&include_all_commits=true)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=shakeel277&layout=compact&theme=tokyonight&hide_border=true)
 
 <br/>
 
