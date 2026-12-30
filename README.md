@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Shakeel Ahmed Samoo
+# 👋 Hi, I'm Shakeel Ahmed
 
 ### 🚀 Android Developer | ROM Enthusiast | Linux & Root Explorer
 
